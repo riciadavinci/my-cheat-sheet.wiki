@@ -9,7 +9,7 @@ This is a collection of all of **commands/syntax/boilerplate** code of the Progr
 - [SQL](sql)
 - [MATLAB](matlab)
 - [Linux Terminal](linux)
-- [Command Line Tools](/Command-Line-Tools-Cheatsheet):
+- [Command Line Tools](./Command-Line-Tools-Cheatsheet):
     - Git
     - Make & Makefiles
     - CMake
