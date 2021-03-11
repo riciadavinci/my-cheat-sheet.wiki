@@ -3,13 +3,13 @@ This is a collection of all of **commands/syntax/boilerplate** code of the Progr
 
 #### Index:
 
-- [Python](python)
-- [C++](cpp)
-- [Javascript](javascript)
-- [SQL](sql)
-- [MATLAB](matlab)
-- [Linux Terminal](linux)
-- [Command Line Tools](./Command-Line-Tools-Cheatsheet):
+- [Python](./python)
+- [C++](./cpp)
+- [Javascript](./javascript)
+- [SQL](./sql)
+- [MATLAB](./matlab)
+- [Linux Terminal](./linux)
+- [Command Line Tools](./cli-tools):
     - Git
     - Make & Makefiles
     - CMake
