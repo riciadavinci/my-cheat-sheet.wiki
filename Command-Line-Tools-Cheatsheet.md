@@ -1,4 +1,4 @@
-[<div style="text-align: right;"> &#8592; return </div>](../README.md)
+[<div style="text-align: right;"> &#8592; return </div>](../)
 
 ### Command Line Tools Cheatsheet</h3>
 - [Git](#git)
