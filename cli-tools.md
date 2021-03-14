@@ -43,6 +43,15 @@ valgrind --leak-check=full ./[executable_filename]
 
 It will also show us if we have used any un-initialized variables (i.e., we are using variables having garbage values). 
 
+
+The option `--show-leak-kinds=<set>` controls the set of leak kinds to show when `--leak-check=full` is specified. The `<set>` of leak kinds is specified in one of the following ways:
+- a comma separated list of one or more of definite indirect possible reachable.
+- `all` to specify the complete set (all leak kinds).
+- `none` for the empty set.
+
+
+The default value for the leak kinds to show is `--show-leak-kinds=definite,possible`.
+
 <br>
 
 With the flag/option `--track-origins=yes` it is possible to track where an un-initialized memory/variable that we are trying to access was allocated on the stack/heap. 
@@ -85,3 +94,12 @@ kcachegrind [callgrind_out_file]
 
 #### GDB <a name="gdb"></a>
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+
+---
+
+##### References:
+1. [Valgrind Official Documentation](https://valgrind.org/docs/manual/mc-manual.html)
+2. [C++ Weekly - Ep 86 - Valgrind by Jason Turner](https://www.youtube.com/watch?v=3l0BQs2ThTo)
+3. [How to use valgrind by Chris Gregg](https://www.youtube.com/watch?v=A5Rc4AwdaOA)
+
+
